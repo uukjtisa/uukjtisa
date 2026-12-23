@@ -19,120 +19,63 @@ through them hands-on, with the documentation and the source open beside me.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/390k%2B-lines%20written-241A12?style=flat-square&labelColor=D69248" alt="390k+ lines written">
-<img src="https://img.shields.io/badge/12%2B-projects%20shipped-241A12?style=flat-square&labelColor=D69248" alt="12+ projects">
+<img src="https://img.shields.io/badge/590k%2B-lines%20written-241A12?style=flat-square&labelColor=D69248" alt="590k+ lines written">
+<img src="https://img.shields.io/badge/14-projects%20shipped-241A12?style=flat-square&labelColor=D69248" alt="14 projects shipped">
 <img src="https://img.shields.io/badge/6-languages%20in%20use-241A12?style=flat-square&labelColor=D69248" alt="6 languages">
-<img src="https://img.shields.io/badge/94k%2B-in%20the%20flagship%20AI%20app-241A12?style=flat-square&labelColor=D69248" alt="94k+ in the flagship AI app">
 
 </div>
 
 ---
 
-## Featured work
+## Recommended projects
+
+The four I like most, and the ones to try first.
 
 <table>
 <tr>
-<td width="58" align="center"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/filet.png" width="42" alt=""></td>
+<td width="84" align="center"><a href="https://github.com/uukjtisa/filet"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/filet.png" width="64" alt="Filet"></a></td>
 <td><b><a href="https://github.com/uukjtisa/filet">Filet</a></b><br>
-Android file manager where every backend — internal storage, archives, APKs, SMB, SFTP, FTP, WebDAV — sits behind one virtual filesystem. Whole-device search in milliseconds, edit inside archives and APKs, Lua scripting, share to any browser on the network.<br>
+Android file manager where every backend, from internal storage and archives to APKs, SMB, SFTP, FTP and WebDAV, sits behind one virtual filesystem. Whole-device search in milliseconds, edit inside archives and APKs, Lua scripting, share to any browser on the network.<br>
 <sub><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>GPL-3.0</code></sub></td>
 </tr>
 
 <tr>
-<td width="58" align="center"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/trawl.png" width="42" alt=""></td>
+<td width="84" align="center"><a href="https://github.com/uukjtisa/trawl"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/trawl.png" width="64" alt="Trawl"></a></td>
 <td><b><a href="https://github.com/uukjtisa/trawl">Trawl</a></b><br>
-Android media downloader — a personal fork of <a href="https://github.com/MaheshTechnicals/Sealplus">Seal Plus</a>, itself a fork of <a href="https://github.com/JunkFood02/Seal">Seal</a>. Adds its own resolvers for four sites and for links that are already media files, and falls back to yt-dlp when they come up empty. Early development.<br>
+Android media downloader. Everything yt-dlp supports, plus its own routes, so a link still works when one way fails. A personal fork of <a href="https://github.com/MaheshTechnicals/Sealplus">Seal Plus</a>, itself a fork of <a href="https://github.com/JunkFood02/Seal">Seal</a>.<br>
 <sub><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>GPL-3.0</code></sub></td>
 </tr>
 
 <tr>
-<td width="58" align="center"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/systema-auxilium.png" width="42" alt=""></td>
-<td><b><a href="https://github.com/uukjtisa/systema-auxilium">systema-auxilium</a></b><br>
-AI desktop assistant that runs real actions from plain language — multi-provider LLM engine, live Python sandbox, voice mode, skills and memory, plus an Android companion.<br>
-<sub><code>Python</code> · <code>PyQt6</code></sub></td>
+<td width="84" align="center"><a href="https://github.com/uukjtisa/reddot"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/reddot.png" width="64" alt="RedDot"></a></td>
+<td><b><a href="https://github.com/uukjtisa/reddot">RedDot</a></b><br>
+Media downloader for Chromium browsers. Records the videos and sound a page plays, from inside the page, and saves its images at full size.<br>
+<sub><code>JavaScript</code> · <code>Manifest V3</code></sub></td>
 </tr>
 
 <tr>
-<td width="58" align="center"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/gitplucker.png" width="42" alt=""></td>
-<td><b><a href="https://pypi.org/project/updater-gitplucker/">updater-gitplucker</a></b><br>
-Pluggable GitHub auto-updater library, published on PyPI — zero-dependency core, network allowlist, 3-way merge.<br>
-<sub><code>Python</code> · <code>MIT</code> · <a href="https://github.com/uukjtisa/updater-gitplucker">source</a></sub></td>
-</tr>
-
-<tr>
-<td width="58" align="center"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/8fork.png" width="42" alt=""></td>
-<td><b><a href="https://github.com/uukjtisa/8fork">8fork</a></b><br>
-A full social platform written from scratch in C++ on raw Winsock — its own HTTP server, role-based moderation, terminal admin panel.<br>
-<sub><code>C++</code></sub></td>
-</tr>
-
-<tr>
-<td width="58" align="center"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/localtransfer.png" width="42" alt=""></td>
-<td><b><a href="https://github.com/uukjtisa/localTransfer.io">localTransfer.io</a></b><br>
-Self-hosted LAN file-sharing server — browser drop UI, mDNS discovery, storage caps.<br>
-<sub><code>C++</code></sub></td>
-</tr>
-
-<tr>
-<td width="58" align="center"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/cmdx.png" width="42" alt=""></td>
-<td><b><a href="https://github.com/uukjtisa/cmdx">cmdx</a></b><br>
-Custom Windows shell replacement — full readline, su/sudo via token impersonation, registry integration.<br>
-<sub><code>C++</code></sub></td>
-</tr>
-
-<tr>
-<td width="58" align="center"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/nxobfus.png" width="42" alt=""></td>
-<td><b><a href="https://github.com/uukjtisa/NxObfus">NxObfus</a></b><br>
-Composable text and file obfuscation toolkit with a GUI and seeded keyfiles.<br>
-<sub><code>Python</code> · <code>MIT</code></sub></td>
+<td width="84" align="center"><a href="https://github.com/uukjtisa/peek"><img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/peek.png" width="64" alt="Peek"></a></td>
+<td><b><a href="https://github.com/uukjtisa/peek">Peek</a></b><br>
+A free, lightweight browser for Windows. One small exe, under 6 MB, with ads blocked from the start.<br>
+<sub><code>C++</code> · <code>WebView2</code></sub></td>
 </tr>
 </table>
 
-**Also public** —
-<img src="https://raw.githubusercontent.com/uukjtisa/uukjtisa/main/assets/icons/zipcracker.png" width="18" align="top" alt="">
-[zipcracker](https://github.com/uukjtisa/zipcracker) — multithreaded ZIP password recovery, C++ ·
-[systema-auxilium-android-module](https://github.com/uukjtisa/systema-auxilium-android-module) — LAN remote, Kotlin
-
----
-
-## The stack
-
-<div align="center">
-
-<p>
-<img src="https://img.shields.io/badge/Python-241A12?style=flat-square&logo=python&logoColor=EE9B5F" alt="Python">
-<img src="https://img.shields.io/badge/C%2B%2B-241A12?style=flat-square&logo=cplusplus&logoColor=EE9B5F" alt="C++">
-<img src="https://img.shields.io/badge/C-241A12?style=flat-square&logo=c&logoColor=EE9B5F" alt="C">
-<img src="https://img.shields.io/badge/Kotlin-241A12?style=flat-square&logo=kotlin&logoColor=EE9B5F" alt="Kotlin">
-<img src="https://img.shields.io/badge/Lua-241A12?style=flat-square&logo=lua&logoColor=EE9B5F" alt="Lua">
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/PyQt6-241A12?style=flat-square&logo=qt&logoColor=EE9B5F" alt="PyQt6">
-<img src="https://img.shields.io/badge/Jetpack%20Compose-241A12?style=flat-square&logo=jetpackcompose&logoColor=EE9B5F" alt="Jetpack Compose">
-<img src="https://img.shields.io/badge/Flask-241A12?style=flat-square&logo=flask&logoColor=EE9B5F" alt="Flask">
-<img src="https://img.shields.io/badge/Win32%20%2F%20Winsock-241A12?style=flat-square&labelColor=241A12&color=241A12" alt="Win32 / Winsock">
-<img src="https://img.shields.io/badge/Android-241A12?style=flat-square&logo=android&logoColor=EE9B5F" alt="Android">
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Anthropic%20Claude-241A12?style=flat-square&logo=anthropic&logoColor=EE9B5F" alt="Anthropic Claude">
-<img src="https://img.shields.io/badge/Gemini-241A12?style=flat-square&logo=googlegemini&logoColor=EE9B5F" alt="Gemini">
-<img src="https://img.shields.io/badge/native%20tool--calling-241A12?style=flat-square&labelColor=241A12&color=241A12" alt="native tool-calling">
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/ESP32-241A12?style=flat-square&logo=espressif&logoColor=EE9B5F" alt="ESP32">
-<img src="https://img.shields.io/badge/Arduino-241A12?style=flat-square&logo=arduino&logoColor=EE9B5F" alt="Arduino">
-<img src="https://img.shields.io/badge/H--bridge%20motor%20control-241A12?style=flat-square&labelColor=241A12&color=241A12" alt="H-bridge motor control">
-<img src="https://img.shields.io/badge/Kalman%20%2F%20sensor%20fusion-241A12?style=flat-square&labelColor=241A12&color=241A12" alt="Kalman / sensor fusion">
-</p>
-
-</div>
-
 ---
 
 <div align="center">
+
+## Support my work
+
+I'm a student, not a professional developer. I build all of this in the hours around school and<br>
+give every line of it away: no ads, no company behind it, no paid tier.<br>
+If something here is useful to you, a donation is what keeps it going.
+
+<a href="https://ko-fi.com/thethirdy2007"><img src="https://img.shields.io/badge/Donate%20on%20Ko--fi-C25E3A?style=for-the-badge&logo=kofi&logoColor=white" height="48" alt="Donate on Ko-fi"></a>
+
+<sub>Can't donate right now? That's completely okay 💛 Everything stays free either way.</sub>
+
+---
 
 <sub>Everything here is source you can clone and read.
 ·
